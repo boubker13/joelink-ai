@@ -1,0 +1,6 @@
+{
+  "name": "JoeLink AI",
+  "description": "منصة ذكية لإدارة وتلخيص وتصنيف الوثائق بالذكاء الاصطناعي - Plateforme intelligente de gestion, résumé et classification de documents",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
