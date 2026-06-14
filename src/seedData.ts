@@ -149,4 +149,127 @@ Il est strictement interdit de copier des documents répertoriés à importance 
 ARTICLE 4 : HORAIRES ET DISPONIBILITÉ
 Pendant les journées de télétravail, les employés sont tenus de respecter les horaires officiels d'ouverture des bureaux de la société, soit de 08:30 à 16:30. Ils doivent être joignables en permanence par e-mail, messagerie professionnelle et outils de visioconférence d'entreprise. Tout manquement répété à cette disponibilité fera l'objet d'un rappel à l'ordre administratif et de la suspension immédiate du droit au télétravail.`
   }
+  ,
+  {
+    id: "doc-4",
+    title: "Facture Fournisseur - Achat Matériel Serveurs",
+    createdAt: "2025-02-02T11:20:00Z",
+    language: "fr",
+    category: "Finances & Comptabilité",
+    importance: "Normal",
+    size: "6.3 KB",
+    tags: ["Facture", "Serveurs", "Finance"],
+    summary: "Facture relative à l'achat de 4 serveurs rack et licences de virtualisation. Montant total TTC 3 450 000 DA, paiement sous 30 jours.",
+    bulletPoints: [
+      "Fournisseur: TekData Algérie",
+      "Quantité: 4 x Serveurs Rack (Modèle R-2025)",
+      "Montant HT: 2 900 000 DA, TVA 20%",
+      "Échéance de paiement: 30 jours",
+      "Référence commande: PO-2025-011"
+    ],
+    content: `FACTURE N° 2025/FT/011
+
+Fournisseur: TekData Algérie
+Adresse: Zone Industrielle, Béjaia
+
+Description: Fourniture et livraison de 4 serveurs rack, installation et licences de virtualisation.
+Montant HT: 2 900 000 DA
+TVA (20%): 580 000 DA
+Total TTC: 3 480 000 DA
+
+Conditions: Paiement à 30 jours fin de mois. Retenue de garantie 5% sur réception.`
+  },
+  {
+    id: "doc-5",
+    title: "Spécification Technique - Module d'Indexation OCR et NER",
+    createdAt: "2025-03-18T09:00:00Z",
+    language: "bilingual",
+    category: "Technique & IT",
+    importance: "Urgent",
+    size: "22.0 KB",
+    tags: ["OCR", "NER", "IA", "Indexation"],
+    summary: "Spécifications techniques pour le module d'indexation: capture OCR, extraction NER bilingue (ar/fr), pipeline de pré-traitement et SLA de latence.",
+    bulletPoints: [
+      "Support PDF scanné et images (JPG, PNG)",
+      "Extraction entités nommées en arabe et français", 
+      "Pipeline asynchrone avec backpressure et retries", 
+      "SLA: 95% des documents traités en <2s pour tailles <500KB"
+    ],
+    content: `SPECIFICATION TECHNIQUE - MODULE OCR/NER
+
+Objectif: Concevoir un module capable d'extraire le texte de documents scannés, d'identifier entités nommées (personnes, sociétés, montants, dates) en arabe et en français, et de produire un JSON d'indexation.
+
+Requirements:
+- Pré-traitement: normalisation des caractères, suppression du bruit, correction d'orientation.
+- OCR: Tesseract optimisé + fine-tuning pour police arabe Naskh.
+- NER: modèle bilingue léger, fallback rule-based.
+- Monitoring: métriques d'erreur et latence exposées via Prometheus.`
+  },
+  {
+    id: "doc-6",
+    title: "PV Réunion Comité Direction - 2025-04-01",
+    createdAt: "2025-04-01T14:00:00Z",
+    language: "fr",
+    category: "Notes de Service",
+    importance: "Normal",
+    size: "3.2 KB",
+    tags: ["Réunion", "Direction", "Roadmap"],
+    summary: "Procès-verbal de la réunion du comité de direction évoquant la feuille de route produit, le budget Q3 et étapes de recrutement.",
+    bulletPoints: [
+      "Validation feuille de route produit 2025: priorités OCR et classification automatique.",
+      "Validation budget Q3: renforcement infra et 2 recrutements backend.",
+      "Action: finaliser la version bêta publique avant fin Q3."
+    ],
+    content: `PV COMITÉ DIRECTION - 01/04/2025
+
+Participants: DG, CTO, CFO, Head of Product
+
+Décisions:
+- Allouer budget additionnel pour le cluster de traitements.
+- Lancer recrutement de 2 ingénieurs backend.
+- Prioriser déploiement pilote OCR/NER.`
+  },
+  {
+    id: "doc-7",
+    title: "Bon de Commande - Achat Logiciels de Sécurité (AR/FR)",
+    createdAt: "2025-05-05T10:30:00Z",
+    language: "bilingual",
+    category: "Finances & Comptabilité",
+    importance: "Normal",
+    size: "4.1 KB",
+    tags: ["Commande", "Sécurité", "Licence"],
+    summary: "Bon de commande pour l'acquisition de licences de sécurité et d'un audit externe prévu en juillet 2025.",
+    bulletPoints: [
+      "Produit: Suite SecureCorp - 50 licences",
+      "Audit externe: mission de sécurité prévue juillet 2025",
+      "Montant estimé: 1 200 000 DA"
+    ],
+    content: `BON DE COMMANDE / أمر شراء
+
+Produit: SecureCorp Suite - 50 licences
+Montant: 1 200 000 DA
+Livraison: 15 jours ouvrés
+Remarque: nécessite installation par fournisseur agréé.`
+  },
+  {
+    id: "doc-8",
+    title: "Note Interne - Plan de Continuité d'Activité",
+    createdAt: "2025-06-12T08:00:00Z",
+    language: "fr",
+    category: "Technique & IT",
+    importance: "Urgent",
+    size: "5.6 KB",
+    tags: ["PCA", "Disaster Recovery", "Infra"],
+    summary: "Directives pour la mise en place du plan de continuité d'activité et procédures de basculement en cas d'incident majeur.",
+    bulletPoints: [
+      "RTO cible: 2 heures pour services critiques.",
+      "Procédure de basculement manuel et automatique documentée.",
+      "Test de basculement semi-annuel requis."
+    ],
+    content: `NOTE INTERNE: PLAN DE CONTINUITÉ D'ACTIVITÉ
+
+Objectif: Assurer la résilience des services critiques JoeLink AI en cas d'incident majeur.
+
+Mesures: Redondance multi-région, sauvegardes quotidiennes, procédure d'escalade.`
+  }
 ];
